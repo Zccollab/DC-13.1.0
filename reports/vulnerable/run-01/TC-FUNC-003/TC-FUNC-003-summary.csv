@@ -1,0 +1,2 @@
+﻿"TestCase","Run","Engine","ProjectCVEs","A","T","F","U","R","DecisionCoverage","Precision","FalseDiscoveryShare","MinFalseShare","MaxFalseShare","NegativeSamples","SampleTN","SampleFP","SampleFPR","ProjectFPR","Measurement","Applicability"
+"TC-FUNC-003","run-01","13.1.0","226","300","117","140","43","0","85.67%","45.53%","54.47%","46.67%","61.00%","3","3","0","0.00%","N/A","Complete","Review required"

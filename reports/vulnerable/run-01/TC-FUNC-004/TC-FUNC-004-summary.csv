@@ -1,0 +1,2 @@
+"TestCase","EngineVersion","TotalSamples","PositiveSamples","NegativeSamples","OriginalDirectDetection","OriginalBundledDetection","ConfirmedPositiveDetection","FalseNegative","NegativeSampleAlerts","NegativeSamplesNotReported","ReviewRequired","PositiveDetectionRate","FalseNegativeRate","ExpectedResultRate"
+"TC-FUNC-004","13.1.0","6","3","3","2","1","3","0","0","3","0","100.00%","0.00%","100.00%"

@@ -1,0 +1,8 @@
+﻿"FileName","DependencyType","Size","SHA256","GroupId","ArtifactId","Version","ExpectedPURL"
+"spring-boot-starter-groovy-templates-1.5.13.RELEASE.jar","Direct","2367","FBAE9F5640B514F8F4E25CFA3689CA77468ACBC34951510814AEB30C8EDBF65E","org.springframework.boot","spring-boot-starter-groovy-templates","1.5.13.RELEASE","pkg:maven/org.springframework.boot/spring-boot-starter-groovy-templates@1.5.13.RELEASE"
+"spring-boot-starter-jdbc-1.5.13.RELEASE.jar","Direct","2259","2664F319B90003BB90934C3E922F91B9FF24063020A7F3FB11D35F72A728F423","org.springframework.boot","spring-boot-starter-jdbc","1.5.13.RELEASE","pkg:maven/org.springframework.boot/spring-boot-starter-jdbc@1.5.13.RELEASE"
+"spring-boot-starter-web-1.5.13.RELEASE.jar","Direct","2348","89374B593524465D89724EE7C7F61BDF88388A0BF3F2F22C325C94AE86DE9141","org.springframework.boot","spring-boot-starter-web","1.5.13.RELEASE","pkg:maven/org.springframework.boot/spring-boot-starter-web@1.5.13.RELEASE"
+"groovy-all-2.4.12.jar","Direct","7033424","6A56AF4BD48903D56BEC62821876CADEFAFD007360CC6BD0D8F7AA8D72B38BE4","org.codehaus.groovy","groovy-all","2.4.12","pkg:maven/org.codehaus.groovy/groovy-all@2.4.12"
+"commons-collections-3.2.jar","Direct","571259","093FEA360752DE55AFCB80CF713403EB1A66CB7DC0D529955B6F4A96F975DF5C","commons-collections","commons-collections","3.2","pkg:maven/commons-collections/commons-collections@3.2"
+"h2-1.4.197.jar","Direct","1927540","37F5216E14AF2772930DFF9B8734353F0A80E89BA3F33E065441DE6537C5E842","com.h2database","h2","1.4.197","pkg:maven/com.h2database/h2@1.4.197"
+"mysql-connector-java-8.0.8-dmr.jar","Direct","2010498","82EC775169C218D871B6266655AE79209CDF7C2AC2318502008C2EC389FC8D55","mysql","mysql-connector-java","8.0.8-dmr","pkg:maven/mysql/mysql-connector-java@8.0.8-dmr"

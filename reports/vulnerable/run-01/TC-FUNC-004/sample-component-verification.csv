@@ -1,0 +1,7 @@
+"SampleId","FileName","GroupId","ArtifactId","Version","CVE","SHA256","DCType","Parent","Status"
+"P1","groovy-all-2.4.12.jar","org.codehaus.groovy","groovy-all","2.4.12","CVE-2020-17521","6A56AF4BD48903D56BEC62821876CADEFAFD007360CC6BD0D8F7AA8D72B38BE4","TopLevel","","Verified"
+"P2","tomcat-embed-websocket-8.5.31.jar","org.apache.tomcat.embed","tomcat-embed-websocket","8.5.31","CVE-2018-8034","DA9D3EE5DF54C0F3207D9B8613DF8F9677D0D7F9168C6C9BCE4FE92723CBA829","Related","tomcat-embed-core-8.5.31.jar","Verified"
+"P3","jackson-databind-2.8.11.1.jar","com.fasterxml.jackson.core","jackson-databind","2.8.11.1","CVE-2019-12086","A7AEC1DF42A9F653E3D84BB05747C8F65FAD0A2767458A73546F9594BA0351D0","TopLevel","","Verified"
+"N1","groovy-all-2.4.12.jar","org.codehaus.groovy","groovy-all","2.4.12","CVE-2015-3253","6A56AF4BD48903D56BEC62821876CADEFAFD007360CC6BD0D8F7AA8D72B38BE4","TopLevel","","Verified"
+"N2","tomcat-embed-core-8.5.31.jar","org.apache.tomcat.embed","tomcat-embed-core","8.5.31","CVE-2018-1336","8A3D9C7D991F159EC7C231F374BD123A42B5165B6A661BD0A5DC7A6BD07805DB","TopLevel","","Verified"
+"N3","jackson-databind-2.8.11.1.jar","com.fasterxml.jackson.core","jackson-databind","2.8.11.1","CVE-2018-7489","A7AEC1DF42A9F653E3D84BB05747C8F65FAD0A2767458A73546F9594BA0351D0","TopLevel","","Verified"

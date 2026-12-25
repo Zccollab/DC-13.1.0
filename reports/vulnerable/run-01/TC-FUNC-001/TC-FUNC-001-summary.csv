@@ -1,0 +1,2 @@
+"TestCase","EngineVersion","GradleDependencies","ActualInputFiles","TopLevelDependencies","RelatedDependencies","TotalExpandedRecords","ThreeWayHashMatch","MissingDependencies","HashMismatch","HashUnavailable","DuplicateDependencies","DuplicateHashes","ExtraDCFiles","ExtraInputFiles","InputCoverage","Result"
+"TC-FUNC-001","13.1.0","44","44","26","18","44","44","0","0","0","0","0","0","0","100%","PASS"

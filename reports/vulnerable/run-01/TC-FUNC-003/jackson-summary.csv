@@ -1,0 +1,4 @@
+﻿"ArtifactId","Version","A","T","F","U","R","DecisionCoverage","Precision","FalseDiscoveryShare","MinFalseShare","MaxFalseShare"
+"jackson-databind","2.8.11.1","59","52","0","7","0","88.14%","100.00%","0.00%","0.00%","11.86%"
+"jackson-annotations","2.8.0","1","0","1","0","0","100.00%","0.00%","100.00%","100.00%","100.00%"
+"jackson-core","2.8.11","1","0","1","0","0","100.00%","0.00%","100.00%","100.00%","100.00%"
