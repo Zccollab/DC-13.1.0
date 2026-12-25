@@ -1,0 +1,13 @@
+2026-12-18T16:11:57.8936890+08:00
+https://github.com/spring-projects/spring-petclinic.git
+Commit = d8fcd11e677102a795326ef73df09b50a646f849
+Apache Maven 3.9.7 (8b094c9513efc1b9ce2d952b3b9c8eaedaf8cbf0)
+Maven home: D:\DevelopmentTools\apache-maven-3.9.7
+Java version: 25.0.5.1, vendor: Eclipse Adoptium, runtime: C:\Program Files\Eclipse Adoptium\jdk-25.0.5.10002-hotspot
+Default locale: zh_CN, platform encoding: UTF-8
+OS name: "windows 11", version: "10.0", arch: "amd64", family: "windows"
+dependency-check-cli version 13.1.0
+DB SHA256 = AC2DDD6C26B1E8D8590E825A2DA1B56C88D68704C4BFF3BF6CA32570EDA5D45B
+DB file time = 2026-12-16T18:52:58.7536026+08:00
+Reports = D:\实习\PRD-platform\reports\petclinic\run-01
+Inputs = D:\实习\petclinic-work\run-01

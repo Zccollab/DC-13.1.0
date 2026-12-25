@@ -1,0 +1,5 @@
+"SampleID","Component","Version","DependencyType","CVE","Expected","Source","Actual","Status"
+"NEG-001","postgresql","42.7.3","Direct","CVE-2024-1597","Not Detected","https://jdbc.postgresql.org/changelogs/2024-02-21-42.7.2-release/","","Not Run"
+"NEG-002","log4j-api","2.23.1","Transitive","CVE-2021-44228","Not Detected","https://logging.apache.org/security.html","","Not Run"
+"POS-001","","","Direct","","Detected","","","Pending Review"
+"POS-002","","","Transitive","","Detected","","","Pending Review"

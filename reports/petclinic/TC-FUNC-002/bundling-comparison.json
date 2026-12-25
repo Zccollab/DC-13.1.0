@@ -1,0 +1,4125 @@
+{
+  "project": "PetClinic d8fcd11",
+  "date": "2026-12-22",
+  "scanInfo": {
+    "engineVersion": "13.1.0",
+    "dataSource": [
+      {
+        "name": "NVD API Last Checked",
+        "timestamp": "2026-12-16T18:52:41+08"
+      },
+      {
+        "name": "NVD API Last Modified",
+        "timestamp": "2026-12-16T10:17:53Z"
+      }
+    ]
+  },
+  "databaseSHA256": "AC2DDD6C26B1E8D8590E825A2DA1B56C88D68704C4BFF3BF6CA32570EDA5D45B",
+  "times": [
+    "2026-12-21T07:27:44.189605Z",
+    "2026-12-22T05:53:53.363238600Z",
+    "2026-12-22T05:54:02.195031400Z"
+  ],
+  "summary": {
+    "on": {
+      "groups": {
+        "PURL Only": 31,
+        "Both": 9,
+        "Neither": 38,
+        "CPE Only": 10
+      },
+      "related": 17,
+      "evidenceMatches": 71,
+      "purlMatches": 40,
+      "purlMismatches": 0,
+      "cpeVersion": {
+        "ExactMatch": 26,
+        "BaseVersionMatch_QualifierUnspecified": 3,
+        "NormalizedMatch": 1
+      },
+      "cpeJarCount": 19,
+      "IDCount": 102,
+      "uniqueIDCount": 102
+    },
+    "off": {
+      "groups": {
+        "PURL Only": 26,
+        "Both": 14,
+        "Neither": 26,
+        "CPE Only": 22
+      },
+      "related": 0,
+      "evidenceMatches": 88,
+      "purlMatches": 40,
+      "purlMismatches": 0,
+      "cpeVersion": {
+        "ExactMatch": 44,
+        "BaseVersionMatch_QualifierUnspecified": 3,
+        "NormalizedMatch": 2
+      },
+      "cpeJarCount": 36,
+      "IDCount": 163,
+      "uniqueIDCount": 102
+    }
+  },
+  "components": [
+    {
+      "name": "HdrHistogram-2.2.1.jar",
+      "gav": "org.hdrhistogram:HdrHistogram:2.2.1",
+      "SHA256": "df6afd38afcf79fc5c8e67087ea953c1b83b040176d5f573db4ce91a260fc07c",
+      "target": false,
+      "implementationVersion": "2.2.1",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.hdrhistogram/HdrHistogram@2.2.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "HikariCP-5.1.0.jar",
+      "gav": "com.zaxxer:HikariCP:5.1.0",
+      "SHA256": "a47a6ee62379694ee52c30036f0931b72f9aee2a801d590341ed82bd839e2134",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.zaxxer/HikariCP@5.1.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.zaxxer/HikariCP@5.1.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "LatencyUtils-2.0.3.jar",
+      "gav": "org.latencyutils:LatencyUtils:2.0.3",
+      "SHA256": "a32a9ffa06b2f4e01c5360f8f9df7bc5d9454a5d373cd8f361347fa5a57165ec",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.latencyutils/LatencyUtils@2.0.3"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:utils_project:utils:2.0.3:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.latencyutils/LatencyUtils@2.0.3"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:utils_project:utils:2.0.3:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "angus-activation-2.0.2.jar",
+      "gav": "org.eclipse.angus:angus-activation:2.0.2",
+      "SHA256": "6dd3bcffc22bce83b07376a0e2e094e4964a3195d4118fb43e380ef35436cc1e",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.eclipse.angus/angus-activation@2.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.eclipse.angus/angus-activation@2.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "antlr4-runtime-4.13.0.jar",
+      "gav": "org.antlr:antlr4-runtime:4.13.0",
+      "SHA256": "bd7f7b5d07bc0b047f10915b32ca4bb1de9e57d8049098882e4453c88c076a5d",
+      "target": false,
+      "implementationVersion": "4.13.0",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.antlr/antlr4-runtime@4.13.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.antlr/antlr4-runtime@4.13.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "aspectjweaver-1.9.22.jar",
+      "gav": "org.aspectj:aspectjweaver:1.9.22",
+      "SHA256": "612cc58624431f70ad34e07545bb6cb843620a00c7c681b364be7c04ef99c3b5",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "file / version",
+          "manifest: org/aspectj/weaver/ / Implementation-Version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "file / version",
+          "manifest: org/aspectj/weaver/ / Implementation-Version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "attoparser-2.0.7.RELEASE.jar",
+      "gav": "org.attoparser:attoparser:2.0.7.RELEASE",
+      "SHA256": "75dd1c045492bff8e1963aabb28bfe903c2064e11e27fe2f0f0aff1ad3d84476",
+      "target": false,
+      "implementationVersion": "2.0.7.RELEASE",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "bootstrap-5.3.3.jar",
+      "gav": "org.webjars.npm:bootstrap:5.3.3",
+      "SHA256": "46cadf7da075b3f0a15e6a4c6b79835c603e8961aeb7ec0b210edbb6d058f08f",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.webjars.npm/bootstrap@5.3.3"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.webjars.npm/bootstrap@5.3.3"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "byte-buddy-1.14.16.jar",
+      "gav": "net.bytebuddy:byte-buddy:1.14.16",
+      "SHA256": "5add6c7b294b2b2ac60c9a4b54f924cd65e4f10ccfed75d2a99d621d6c5f0a8d",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/net.bytebuddy/byte-buddy@1.14.16"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/net.bytebuddy/byte-buddy@1.14.16"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "cache-api-1.1.1.jar",
+      "gav": "javax.cache:cache-api:1.1.1",
+      "SHA256": "9f34e007edfa82a7b2a2e1b969477dcf5099ce7f4f926fb54ce7e27c4a0cd54b",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/javax.cache/cache-api@1.1.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/javax.cache/cache-api@1.1.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "caffeine-3.1.8.jar",
+      "gav": "com.github.ben-manes.caffeine:caffeine:3.1.8",
+      "SHA256": "7dd15f9df1be238ffaa367ce6f556737a88031de4294dad18eef57c474ddf1d3",
+      "target": false,
+      "implementationVersion": "3.1.8",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "checker-qual-3.42.0.jar",
+      "gav": "org.checkerframework:checker-qual:3.42.0",
+      "SHA256": "ccaedd33af0b7894d9f2f3b644f4d19e43928e32902e61ac4d10777830f5aac7",
+      "target": false,
+      "implementationVersion": "3.42.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "classmate-1.7.0.jar",
+      "gav": "com.fasterxml:classmate:1.7.0",
+      "SHA256": "cb868f231c5cceb89d795ea00e6e1b7a93b8f4ac1ce1d8be76dde322dff4a046",
+      "target": false,
+      "implementationVersion": "1.7.0",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.fasterxml/classmate@1.7.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.fasterxml/classmate@1.7.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "error_prone_annotations-2.21.1.jar",
+      "gav": "com.google.errorprone:error_prone_annotations:2.21.1",
+      "SHA256": "d1f3c66aa91ac52549e00ae3b208ba4b9af7d72d68f230643553beb38e6118ac",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.google.errorprone/error_prone_annotations@2.21.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.google.errorprone/error_prone_annotations@2.21.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "font-awesome-4.7.0.jar",
+      "gav": "org.webjars.npm:font-awesome:4.7.0",
+      "SHA256": "d786751120afe993113902d3eaccb4f596cfd5c98583a2abd76f6a57a8af865a",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.webjars.npm/font-awesome@4.7.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.webjars.npm/font-awesome@4.7.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "h2-2.2.224.jar",
+      "gav": "com.h2database:h2:2.2.224",
+      "SHA256": "b9d8f19358ada82a4f6eb5b174c6cfe320a375b5a9cb5a4fe456d623e6e55497",
+      "target": false,
+      "implementationVersion": "2.2.224",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:h2database:h2:2.2.224:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:h2database:h2:2.2.224:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "hibernate-commons-annotations-6.0.6.Final.jar",
+      "gav": "org.hibernate.common:hibernate-commons-annotations:6.0.6.Final",
+      "SHA256": "cd974e0a8481fafdbaf9b4a0f08bb5a6c969b0365482763eedf77e6fd7f493b7",
+      "target": false,
+      "implementationVersion": "6.0.6.Final",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "hibernate-core-6.5.2.Final.jar",
+      "gav": "org.hibernate.orm:hibernate-core:6.5.2.Final",
+      "SHA256": "63b22b49daa0b7b930b45326f7df81f1ec74f33e67d3ab1ff5c58c7e0597c825",
+      "target": false,
+      "implementationVersion": "6.5.2.Final",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:hibernate:hibernate_orm:6.5.2:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:hibernate:hibernate_orm:6.5.2:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "hibernate-validator-8.0.1.Final.jar",
+      "gav": "org.hibernate.validator:hibernate-validator:8.0.1.Final",
+      "SHA256": "8c1244a498231091fe723d9666a93444ee9f93607245c6b29829dc5fe57a335c",
+      "target": false,
+      "implementationVersion": "8.0.1.Final",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.hibernate.validator/hibernate-validator@8.0.1.Final"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:hibernate:hibernate-validator:8.0.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:redhat:hibernate_validator:8.0.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.hibernate.validator/hibernate-validator@8.0.1.Final"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:hibernate:hibernate-validator:8.0.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:redhat:hibernate_validator:8.0.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "istack-commons-runtime-4.1.2.jar",
+      "gav": "com.sun.istack:istack-commons-runtime:4.1.2",
+      "SHA256": "7fd6792361f4dd00f8c56af4a20cecc0066deea4a8f3dec38348af23fc2296ee",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.sun.istack/istack-commons-runtime@4.1.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jackson-annotations-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.core:jackson-annotations:2.17.1",
+      "SHA256": "fccad82e13172c0e4384db71577219c9b8631c0820f4b18daaa57016fb661c76",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": "jackson-core-2.17.1.jar",
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-core:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jackson-core-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.core:jackson-core:2.17.1",
+      "SHA256": "ddb26c8a1f1a84535e8213c48b35b253370434e3287b3cf15777856fc4e58ce6",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-core:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-core:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jackson-databind-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.core:jackson-databind:2.17.1",
+      "SHA256": "b6ca2f7d5b1ab245cec5495ec339773d2d90554c48592590673fb18f4400a948",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-core:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-databind:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-54512",
+          "CVE-2026-54513",
+          "CVE-2026-54514",
+          "CVE-2026-54515"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-core:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-databind:2.17.1:*:*:*:*:*:*:*",
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid",
+          "pom / name"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-54512",
+          "CVE-2026-54513",
+          "CVE-2026-54514",
+          "CVE-2026-54515"
+        ]
+      }
+    },
+    {
+      "name": "jackson-datatype-jdk8-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.17.1",
+      "SHA256": "06817b785e33d2247747a620825a7569d988cf2aeda2ae21eb3eaddfecb34b0e",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jdk8@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jackson-datatype-jsr310-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.17.1",
+      "SHA256": "56765d55ac8cffdd757c1a534ec965e70b01176f64dfd7e70b0db34d8babc9fa",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": "jackson-datatype-jdk8-2.17.1.jar",
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.datatype/jackson-datatype-jsr310@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jackson-module-parameter-names-2.17.1.jar",
+      "gav": "com.fasterxml.jackson.module:jackson-module-parameter-names:2.17.1",
+      "SHA256": "55a0c54a82c30524981335c7835e326ca09f489cf0f5d5e2a34b5c4c6cc1a0a5",
+      "target": false,
+      "implementationVersion": "2.17.1",
+      "on": {
+        "parent": "jackson-datatype-jdk8-2.17.1.jar",
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/com.fasterxml.jackson.module/jackson-module-parameter-names@2.17.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:fasterxml:jackson-modules-java8:2.17.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.activation-api-2.1.3.jar",
+      "gav": "jakarta.activation:jakarta.activation-api:2.1.3",
+      "SHA256": "01b176d718a169263e78290691fc479977186bcc6b333487325084d6586f4627",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.3"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.activation/jakarta.activation-api@2.1.3"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.annotation-api-2.1.1.jar",
+      "gav": "jakarta.annotation:jakarta.annotation-api:2.1.1",
+      "SHA256": "5f65fdaf424eee2b55e1d882ba9bb376be93fb09b37b808be6e22e8851c909fe",
+      "target": false,
+      "implementationVersion": "2.1.1",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.annotation/jakarta.annotation-api@2.1.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.inject-api-2.0.1.jar",
+      "gav": "jakarta.inject:jakarta.inject-api:2.0.1",
+      "SHA256": "f7dc98062fccf14126abb751b64fab12c312566e8cbdc8483598bffcea93af7c",
+      "target": false,
+      "implementationVersion": "2.0",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.inject/jakarta.inject-api@2.0.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.persistence-api-3.1.0.jar",
+      "gav": "jakarta.persistence:jakarta.persistence-api:3.1.0",
+      "SHA256": "475389446d35c6f46c565728b756dc508c284644ea2690644e0d8e7e339d42fd",
+      "target": false,
+      "implementationVersion": "3.1.0",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.1.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.persistence/jakarta.persistence-api@3.1.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.transaction-api-2.0.1.jar",
+      "gav": "jakarta.transaction:jakarta.transaction-api:2.0.1",
+      "SHA256": "50c0a7c760c13ae6c042acf182b28f0047413db95b4636fb8879bcffab5ba875",
+      "target": false,
+      "implementationVersion": "2.0.1",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.transaction/jakarta.transaction-api@2.0.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.transaction/jakarta.transaction-api@2.0.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.validation-api-3.0.2.jar",
+      "gav": "jakarta.validation:jakarta.validation-api:3.0.2",
+      "SHA256": "291c25e6910cc6a7ebd96d4c6baebf6d7c37676c5482c2d96146e901b62c1fc9",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.validation/jakarta.validation-api@3.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.validation/jakarta.validation-api@3.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jakarta.xml.bind-api-4.0.2.jar",
+      "gav": "jakarta.xml.bind:jakarta.xml.bind-api:4.0.2",
+      "SHA256": "0d6bcfe47763e85047acf7c398336dc84ff85ebcad0a7cb6f3b9d3e981245406",
+      "target": false,
+      "implementationVersion": "4.0.2",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/jakarta.xml.bind/jakarta.xml.bind-api@4.0.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / bundle-symbolicname",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jandex-3.1.2.jar",
+      "gav": "io.smallrye:jandex:3.1.2",
+      "SHA256": "dee12fa1787d5523ed1a02d6c63b19e7aef6ac560f7c6d70595db01aa37e041e",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/io.smallrye/jandex@3.1.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/io.smallrye/jandex@3.1.2"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jaxb-core-4.0.5.jar",
+      "gav": "org.glassfish.jaxb:jaxb-core:4.0.5",
+      "SHA256": "ad3fd9bf00de3eda9859f70b6cfb011e2fe9904804e16a2665092888ece0fdca",
+      "target": false,
+      "implementationVersion": "4.0.5 - cb19596",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / build-version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/jaxb-core@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / build-version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jaxb-runtime-4.0.5.jar",
+      "gav": "org.glassfish.jaxb:jaxb-runtime:4.0.5",
+      "SHA256": "485d8940e76373a7f300815ea5504bf5b726c234425ad30971019d133124cca4",
+      "target": false,
+      "implementationVersion": "4.0.5 - cb19596",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / build-version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/jaxb-runtime@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / build-version",
+          "Manifest / implementation-build-id",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jboss-logging-3.5.3.Final.jar",
+      "gav": "org.jboss.logging:jboss-logging:3.5.3.Final",
+      "SHA256": "7b119460de174195aca412dfed52ca0bbef0ece26c2d74301b6172cfadf4ff59",
+      "target": false,
+      "implementationVersion": "3.5.3.Final",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.jboss.logging/jboss-logging@3.5.3.Final"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.jboss.logging/jboss-logging@3.5.3.Final"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "pom / parent-version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "jul-to-slf4j-2.0.13.jar",
+      "gav": "org.slf4j:jul-to-slf4j:2.0.13",
+      "SHA256": "fa5ed8f23df2158d0d4d5c82f85cae289d36cc3cd7b7497deff5a37b0b7d7878",
+      "target": false,
+      "implementationVersion": "2.0.13",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.slf4j/jul-to-slf4j@2.0.13"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.slf4j/jul-to-slf4j@2.0.13"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "log4j-api-2.23.1.jar",
+      "gav": "org.apache.logging.log4j:log4j-api:2.23.1",
+      "SHA256": "92ec1fd36ab3bc09de6198d2d7c0914685c0f7127ea931acc32fd2ecdd82ea89",
+      "target": false,
+      "implementationVersion": "2.23.1",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:apache:log4j:2.23.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-34477",
+          "CVE-2026-34479",
+          "CVE-2026-49844"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.apache.logging.log4j/log4j-api@2.23.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:apache:log4j:2.23.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-34477",
+          "CVE-2026-34479",
+          "CVE-2026-49844"
+        ]
+      }
+    },
+    {
+      "name": "log4j-to-slf4j-2.23.1.jar",
+      "gav": "org.apache.logging.log4j:log4j-to-slf4j:2.23.1",
+      "SHA256": "7937a84055156910234e3b42868f55e68ff4b7becbb6ffd10146f72f5bf54dd5",
+      "target": false,
+      "implementationVersion": "2.23.1",
+      "on": {
+        "parent": "log4j-api-2.23.1.jar",
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.23.1"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.apache.logging.log4j/log4j-to-slf4j@2.23.1"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:apache:log4j:2.23.1:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-34477",
+          "CVE-2026-34479",
+          "CVE-2026-49844"
+        ]
+      }
+    },
+    {
+      "name": "logback-classic-1.5.6.jar",
+      "gav": "ch.qos.logback:logback-classic:1.5.6",
+      "SHA256": "6115c6cac5ed1d9db810d14f2f7f4dd6a9f21f0acbba8016e4daaca2ba0f5eb8",
+      "target": false,
+      "implementationVersion": "1.5.6",
+      "on": {
+        "parent": "logback-core-1.5.6.jar",
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/ch.qos.logback/logback-classic@1.5.6"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/ch.qos.logback/logback-classic@1.5.6"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:qos:logback:1.5.6:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "logback-core-1.5.6.jar",
+      "gav": "ch.qos.logback:logback-core:1.5.6",
+      "SHA256": "898c7d120199f37e1acc8118d97ab15a4d02b0e72e27ba9f05843cb374e160c6",
+      "target": false,
+      "implementationVersion": "1.5.6",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/ch.qos.logback/logback-core@1.5.6"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:qos:logback:1.5.6:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/ch.qos.logback/logback-core@1.5.6"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:qos:logback:1.5.6:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "micrometer-commons-1.13.0.jar",
+      "gav": "io.micrometer:micrometer-commons:1.13.0",
+      "SHA256": "039aef255b5092561fdf649367fd0ff9af8da00aadb25f0c60cf30ebad8dceb8",
+      "target": false,
+      "implementationVersion": "1.13.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "micrometer-core-1.13.0.jar",
+      "gav": "io.micrometer:micrometer-core:1.13.0",
+      "SHA256": "1ced414878f151d08617b47732fa67a5d06b47b63903e2722f40e2294e883643",
+      "target": false,
+      "implementationVersion": "1.13.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "micrometer-jakarta9-1.13.0.jar",
+      "gav": "io.micrometer:micrometer-jakarta9:1.13.0",
+      "SHA256": "4392321128eca6773804fc8c6525ca81424d49abad72fa3082df6b96bb59a6d0",
+      "target": false,
+      "implementationVersion": "1.13.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "micrometer-observation-1.13.0.jar",
+      "gav": "io.micrometer:micrometer-observation:1.13.0",
+      "SHA256": "33e7c9de55ef34ae502a2ad6c4c9786563b6d44eca2cbd2b832911594b378858",
+      "target": false,
+      "implementationVersion": "1.13.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / bundle-symbolicname",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "mysql-connector-j-8.3.0.jar",
+      "gav": "com.mysql:mysql-connector-j:8.3.0",
+      "SHA256": "94e7fa815370cdcefed915db7f53f88445fac110f8c3818392b992ec9ee6d295",
+      "target": false,
+      "implementationVersion": "8.3.0",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:oracle:connector\\/j:8.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:oracle:mysql_connector\\/j:8.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:oracle:mysql_connectors:8.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:oracle:connector\\/j:8.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:oracle:mysql_connector\\/j:8.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:oracle:mysql_connectors:8.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "postgresql-42.7.3.jar",
+      "gav": "org.postgresql:postgresql:42.7.3",
+      "SHA256": "a2644cbfba1baa145ff7e8c8ef582a6eed7a7ec4ca792f7f054122bdec756268",
+      "target": false,
+      "implementationVersion": "42.7.3",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:postgresql:postgresql:42.7.3:*:*:*:*:*:*:*",
+          "cpe:2.3:a:postgresql:postgresql_jdbc_driver:42.7.3:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-42198"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:postgresql:postgresql:42.7.3:*:*:*:*:*:*:*",
+          "cpe:2.3:a:postgresql:postgresql_jdbc_driver:42.7.3:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-42198"
+        ]
+      }
+    },
+    {
+      "name": "slf4j-api-2.0.13.jar",
+      "gav": "org.slf4j:slf4j-api:2.0.13",
+      "SHA256": "e7c2a48e8515ba1f49fa637d57b4e2f590b3f5bd97407ac699c3aa5efb1204a9",
+      "target": false,
+      "implementationVersion": "2.0.13",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.slf4j/slf4j-api@2.0.13"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.slf4j/slf4j-api@2.0.13"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Bundle-Version",
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "snakeyaml-2.2.jar",
+      "gav": "org.yaml:snakeyaml:2.2",
+      "SHA256": "1467931448a0817696ae2805b7b8b20bfb082652bf9c4efaed528930dc49389b",
+      "target": false,
+      "implementationVersion": null,
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.yaml/snakeyaml@2.2"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:snakeyaml_project:snakeyaml:2.2:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.yaml/snakeyaml@2.2"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:snakeyaml_project:snakeyaml:2.2:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-aop-6.1.8.jar",
+      "gav": "org.springframework:spring-aop:6.1.8",
+      "SHA256": "34a94cc105d68316a6a7dfbd0df58206e46acc5050e00cdb12d50bc34c9901bf",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-aspects-6.1.8.jar",
+      "gav": "org.springframework:spring-aspects:6.1.8",
+      "SHA256": "7cddc44d6d86b707d688235a30eff8d778ed7631bb1270ecd0ab83b97de47051",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-beans-6.1.8.jar",
+      "gav": "org.springframework:spring-beans:6.1.8",
+      "SHA256": "0b61cfe36446671cb1f5d6904d263580e6c9f57890866058de27afdd43a33d7f",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot:3.3.0",
+      "SHA256": "f4d6fd50467d2c7a956eebffc96336ec771fa629fa57ed87279a5f43329b7ac3",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-actuator-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-actuator:3.3.0",
+      "SHA256": "3ac4e02dbc48750b3b8fd59b2327b17f8432b7a413db08f2a0158636cbc656d7",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-actuator-autoconfigure-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-actuator-autoconfigure:3.3.0",
+      "SHA256": "a6ad871e96cf8e9258d10c417702a2caffb5671cee6dda22efe9fc3f15531f42",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-autoconfigure-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-autoconfigure:3.3.0",
+      "SHA256": "0d53c617019b23333f916dd9422fcd56e73cc90d57dd3ed14da965be3d2bff24",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter:3.3.0",
+      "SHA256": "7d1cc5dddc1a5a400e65746531faa79d80f836e6042cfdb14f895d930dfde3e9",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-actuator-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-actuator:3.3.0",
+      "SHA256": "0731515e7a5b61f88bae1720e457ea0d79828411207762377cf6e93ebc6a42a3",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-aop-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-aop:3.3.0",
+      "SHA256": "de0d0a06c4762b9f483b670d63e2e9908e2a1443e37c1732dfada68a3d4212e7",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-cache-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-cache:3.3.0",
+      "SHA256": "44d45e50ba74d037279690e94bdde9141ae6ce6c5d5ce6514313b7e3227c4e53",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-data-jpa-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-data-jpa:3.3.0",
+      "SHA256": "468437c010f75cbcb43443f60a79e820b8fe75291ff44f7ee78b267331b108f0",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-jdbc-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-jdbc:3.3.0",
+      "SHA256": "2c7b4bfee47e6972cb201fd8376ebeb6030e67157a3a0310fae1cd26b24eea3a",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-json-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-json:3.3.0",
+      "SHA256": "4d492c73f0f2cfb8fa161124de8a22bf22501c77e38e222510a38fea28411cd5",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-logging-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-logging:3.3.0",
+      "SHA256": "b44799bf63c633c3d13eaf399edf7de1eaee1f5e62340ed6d9e95a83ee1a0490",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-thymeleaf-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-thymeleaf:3.3.0",
+      "SHA256": "9c63a18a504d623b16fc14cb1dade6b1502315d38bdc5227de4a63fcfc817c4d",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:thymeleaf:thymeleaf:3.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:thymeleaf:thymeleaf:3.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-tomcat-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-tomcat:3.3.0",
+      "SHA256": "721f86a4ca470b8d2f2456e3cf84cec97cb3dcff963a73eb4e73ae150bf51072",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-validation-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-validation:3.3.0",
+      "SHA256": "d4a85325d3db7a2c0bc66810f72f34a9479289e14dbd0beeb89468bc676f29ca",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-boot-starter-web-3.3.0.jar",
+      "gav": "org.springframework.boot:spring-boot-starter-web:3.3.0",
+      "SHA256": "117bcb86cd7423ab62bc523ffc9300d8577cf9b1bd8265fcc340e9f99d817f31",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-context-6.1.8.jar",
+      "gav": "org.springframework:spring-context:6.1.8",
+      "SHA256": "d55a10880b52dc97496b3eece71ee82972206f7bd6ca13fa12bd8f2f4aae679f",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-context-support-6.1.8.jar",
+      "gav": "org.springframework:spring-context-support:6.1.8",
+      "SHA256": "35c68bd56d54c9d71eeecd2e531e1aaf6637272c64ca96a7e5af4e30310bf3e4",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-core-6.1.8.jar",
+      "gav": "org.springframework:spring-core:6.1.8",
+      "SHA256": "aa1bd77c5c3fc62c3bcc6e461a768864d301db489a8d6a9fe31907547c0e3568",
+      "target": false,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*",
+          "cpe:2.3:a:springsource:spring_framework:6.1.8:*:*:*:*:*:*:*",
+          "cpe:2.3:a:vmware:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2024-38820",
+          "CVE-2026-22735",
+          "CVE-2026-22737",
+          "CVE-2026-22740",
+          "CVE-2026-22741",
+          "CVE-2026-22745",
+          "CVE-2026-41838",
+          "CVE-2026-41839",
+          "CVE-2026-41840",
+          "CVE-2026-41841",
+          "CVE-2026-41842",
+          "CVE-2026-41843",
+          "CVE-2026-41844",
+          "CVE-2026-41845",
+          "CVE-2026-41846",
+          "CVE-2026-41848",
+          "CVE-2026-41850",
+          "CVE-2026-41851",
+          "CVE-2026-41852",
+          "CVE-2026-41853",
+          "CVE-2026-41855",
+          "CVE-2026-47884",
+          "CVE-2026-47885",
+          "CVE-2026-47886",
+          "CVE-2026-47887",
+          "CVE-2026-47888",
+          "CVE-2026-47891",
+          "CVE-2026-47892",
+          "CVE-2026-47893",
+          "CVE-2026-59280",
+          "CVE-2026-59281",
+          "CVE-2026-59282",
+          "CVE-2026-59283",
+          "CVE-2026-59313",
+          "CVE-2026-59314"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*",
+          "cpe:2.3:a:springsource:spring_framework:6.1.8:*:*:*:*:*:*:*",
+          "cpe:2.3:a:vmware:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2024-38820",
+          "CVE-2026-22735",
+          "CVE-2026-22737",
+          "CVE-2026-22740",
+          "CVE-2026-22741",
+          "CVE-2026-22745",
+          "CVE-2026-41838",
+          "CVE-2026-41839",
+          "CVE-2026-41840",
+          "CVE-2026-41841",
+          "CVE-2026-41842",
+          "CVE-2026-41843",
+          "CVE-2026-41844",
+          "CVE-2026-41845",
+          "CVE-2026-41846",
+          "CVE-2026-41848",
+          "CVE-2026-41850",
+          "CVE-2026-41851",
+          "CVE-2026-41852",
+          "CVE-2026-41853",
+          "CVE-2026-41855",
+          "CVE-2026-47884",
+          "CVE-2026-47885",
+          "CVE-2026-47886",
+          "CVE-2026-47887",
+          "CVE-2026-47888",
+          "CVE-2026-47891",
+          "CVE-2026-47892",
+          "CVE-2026-47893",
+          "CVE-2026-59280",
+          "CVE-2026-59281",
+          "CVE-2026-59282",
+          "CVE-2026-59283",
+          "CVE-2026-59313",
+          "CVE-2026-59314"
+        ]
+      }
+    },
+    {
+      "name": "spring-data-commons-3.3.0.jar",
+      "gav": "org.springframework.data:spring-data-commons:3.3.0",
+      "SHA256": "e20a3d2bcd7816ab50c07d211912aac9579f6d202e99cdd1c144b834dbe43531",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.springframework.data/spring-data-commons@3.3.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.springframework.data/spring-data-commons@3.3.0"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-data-jpa-3.3.0.jar",
+      "gav": "org.springframework.data:spring-data-jpa:3.3.0",
+      "SHA256": "9195de230d58e4b1c9a0dc1c3a352225998e341dda4f0ac069cedf9ecb4bd2c0",
+      "target": false,
+      "implementationVersion": "3.3.0",
+      "on": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.springframework.data/spring-data-jpa@3.3.0"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_data_jpa:3.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:vmware:spring_data_jpa:3.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-47834"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "Both",
+        "purls": [
+          "pkg:maven/org.springframework.data/spring-data-jpa@3.3.0"
+        ],
+        "purlMatch": true,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_data_jpa:3.3.0:*:*:*:*:*:*:*",
+          "cpe:2.3:a:vmware:spring_data_jpa:3.3.0:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-47834"
+        ]
+      }
+    },
+    {
+      "name": "spring-expression-6.1.8.jar",
+      "gav": "org.springframework:spring-expression:6.1.8",
+      "SHA256": "9cd9833aa512570d0cd73a027c7daa6c58db0f3a8910e63e652b5f931e7acffb",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-jcl-6.1.8.jar",
+      "gav": "org.springframework:spring-jcl:6.1.8",
+      "SHA256": "aaf3cf8133435b4e96069ecf7303ea5601e82c5f80273a8556e7f5d712c2c281",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-jdbc-6.1.8.jar",
+      "gav": "org.springframework:spring-jdbc:6.1.8",
+      "SHA256": "67731c6695aba1487c769275723b71df10f4f35bac191903cc603d47afaf4574",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-orm-6.1.8.jar",
+      "gav": "org.springframework:spring-orm:6.1.8",
+      "SHA256": "28f626823247908e21cef9f68c2d1d55c1d1917b409bc9897d9a8ca9408894f7",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-tx-6.1.8.jar",
+      "gav": "org.springframework:spring-tx:6.1.8",
+      "SHA256": "29bb9e300bdb420adfe1a521be5b85e90cf9e5028f9a6d8cf129e8d3e3285ced",
+      "target": false,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-web-6.1.8.jar",
+      "gav": "org.springframework:spring-web:6.1.8",
+      "SHA256": "82ad9c1e574a0e0d784520c6d2e5409f6f0d22bbdc4029bbed23a40a1bac9398",
+      "target": false,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "spring-webmvc-6.1.8.jar",
+      "gav": "org.springframework:spring-webmvc:6.1.8",
+      "SHA256": "e39c24eea169134a430e9a1980537fab92aeb91498ee26b762e5166362ace0aa",
+      "target": true,
+      "implementationVersion": "6.1.8",
+      "on": {
+        "parent": "spring-tx-6.1.8.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:pivotal_software:spring_framework:6.1.8:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "thymeleaf-3.1.2.RELEASE.jar",
+      "gav": "org.thymeleaf:thymeleaf:3.1.2.RELEASE",
+      "SHA256": "2b3a714be2de349ccb60c65603ae5e8bd7060c7a4f8833485707671e9a862a24",
+      "target": false,
+      "implementationVersion": "3.1.2.RELEASE",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:thymeleaf:thymeleaf:3.1.2:release:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-40477",
+          "CVE-2026-40478"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:thymeleaf:thymeleaf:3.1.2:release:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-40477",
+          "CVE-2026-40478"
+        ]
+      }
+    },
+    {
+      "name": "thymeleaf-spring6-3.1.2.RELEASE.jar",
+      "gav": "org.thymeleaf:thymeleaf-spring6:3.1.2.RELEASE",
+      "SHA256": "2d2dd31d1252d3777b521db6b371de986efabd2d5b15d51c5cad78b79cd7799c",
+      "target": true,
+      "implementationVersion": "3.1.2.RELEASE",
+      "on": {
+        "parent": "thymeleaf-3.1.2.RELEASE.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:thymeleaf:thymeleaf:3.1.2:release:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Implementation-Title",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": [
+          "CVE-2026-40477",
+          "CVE-2026-40478"
+        ]
+      }
+    },
+    {
+      "name": "tomcat-embed-core-10.1.24.jar",
+      "gav": "org.apache.tomcat.embed:tomcat-embed-core:10.1.24",
+      "SHA256": "8bced76143c505907256d10c5d13b510f941a381f2ec1dce11ab99c37b277901",
+      "target": false,
+      "implementationVersion": "10.1.24",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:apache:tomcat:10.1.24:*:*:*:*:*:*:*",
+          "cpe:2.3:a:apache_tomcat:apache_tomcat:10.1.24:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2024-34750",
+          "CVE-2024-38286",
+          "CVE-2024-50379",
+          "CVE-2024-52316",
+          "CVE-2024-54677",
+          "CVE-2024-56337",
+          "CVE-2025-24813",
+          "CVE-2025-31650",
+          "CVE-2025-31651",
+          "CVE-2025-46701",
+          "CVE-2025-48988",
+          "CVE-2025-48989",
+          "CVE-2025-49124",
+          "CVE-2025-49125",
+          "CVE-2025-52520",
+          "CVE-2025-53506",
+          "CVE-2025-55668",
+          "CVE-2025-55752",
+          "CVE-2025-55754",
+          "CVE-2025-61795",
+          "CVE-2025-66614",
+          "CVE-2026-24733",
+          "CVE-2026-24734",
+          "CVE-2026-24880",
+          "CVE-2026-25854",
+          "CVE-2026-29145",
+          "CVE-2026-29146",
+          "CVE-2026-34483",
+          "CVE-2026-34487",
+          "CVE-2026-34500",
+          "CVE-2026-41284",
+          "CVE-2026-41293",
+          "CVE-2026-42498",
+          "CVE-2026-43512",
+          "CVE-2026-43513",
+          "CVE-2026-43514",
+          "CVE-2026-43515",
+          "CVE-2026-50229",
+          "CVE-2026-53404",
+          "CVE-2026-53434",
+          "CVE-2026-55276",
+          "CVE-2026-55955",
+          "CVE-2026-55956",
+          "CVE-2026-55957",
+          "CVE-2026-59083",
+          "CVE-2026-59084",
+          "CVE-2026-65182",
+          "CVE-2026-65183",
+          "CVE-2026-65905",
+          "CVE-2026-65927",
+          "CVE-2026-66299",
+          "CVE-2026-66422",
+          "CVE-2026-68525",
+          "CVE-2026-68569",
+          "CVE-2026-68763",
+          "CVE-2026-73180"
+        ]
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:apache:tomcat:10.1.24:*:*:*:*:*:*:*",
+          "cpe:2.3:a:apache_tomcat:apache_tomcat:10.1.24:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2024-34750",
+          "CVE-2024-38286",
+          "CVE-2024-50379",
+          "CVE-2024-52316",
+          "CVE-2024-54677",
+          "CVE-2024-56337",
+          "CVE-2025-24813",
+          "CVE-2025-31650",
+          "CVE-2025-31651",
+          "CVE-2025-46701",
+          "CVE-2025-48988",
+          "CVE-2025-48989",
+          "CVE-2025-49124",
+          "CVE-2025-49125",
+          "CVE-2025-52520",
+          "CVE-2025-53506",
+          "CVE-2025-55668",
+          "CVE-2025-55752",
+          "CVE-2025-55754",
+          "CVE-2025-61795",
+          "CVE-2025-66614",
+          "CVE-2026-24733",
+          "CVE-2026-24734",
+          "CVE-2026-24880",
+          "CVE-2026-25854",
+          "CVE-2026-29145",
+          "CVE-2026-29146",
+          "CVE-2026-34483",
+          "CVE-2026-34487",
+          "CVE-2026-34500",
+          "CVE-2026-41284",
+          "CVE-2026-41293",
+          "CVE-2026-42498",
+          "CVE-2026-43512",
+          "CVE-2026-43513",
+          "CVE-2026-43514",
+          "CVE-2026-43515",
+          "CVE-2026-50229",
+          "CVE-2026-53404",
+          "CVE-2026-53434",
+          "CVE-2026-55276",
+          "CVE-2026-55955",
+          "CVE-2026-55956",
+          "CVE-2026-55957",
+          "CVE-2026-59083",
+          "CVE-2026-59084",
+          "CVE-2026-65182",
+          "CVE-2026-65183",
+          "CVE-2026-65905",
+          "CVE-2026-65927",
+          "CVE-2026-66299",
+          "CVE-2026-66422",
+          "CVE-2026-68525",
+          "CVE-2026-68569",
+          "CVE-2026-68763",
+          "CVE-2026-73180"
+        ]
+      }
+    },
+    {
+      "name": "tomcat-embed-el-10.1.24.jar",
+      "gav": "org.apache.tomcat.embed:tomcat-embed-el:10.1.24",
+      "SHA256": "7d869fdc8b5c4621ca37962849fc2f78e3f440beacafae12a7b59e451dacb78b",
+      "target": false,
+      "implementationVersion": "10.1.24",
+      "on": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:apache_tomcat:apache_tomcat:10.1.24:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:apache_tomcat:apache_tomcat:10.1.24:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "tomcat-embed-websocket-10.1.24.jar",
+      "gav": "org.apache.tomcat.embed:tomcat-embed-websocket:10.1.24",
+      "SHA256": "3badb58e1937273455453f0fa64c0d5b8df3c6767373b269431a04dea5bf4018",
+      "target": true,
+      "implementationVersion": "10.1.24",
+      "on": {
+        "parent": "tomcat-embed-core-10.1.24.jar",
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [],
+        "versions": [],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "CPE Only",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [
+          "cpe:2.3:a:apache:tomcat:10.1.24:*:*:*:*:*:*:*",
+          "cpe:2.3:a:apache_tomcat:apache_tomcat:10.1.24:*:*:*:*:*:*:*"
+        ],
+        "products": [
+          "Manifest / Bundle-Name",
+          "file / name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version",
+          "file / version"
+        ],
+        "reportedIDs": [
+          "CVE-2024-34750",
+          "CVE-2024-38286",
+          "CVE-2024-50379",
+          "CVE-2024-52316",
+          "CVE-2024-54677",
+          "CVE-2024-56337",
+          "CVE-2025-24813",
+          "CVE-2025-31650",
+          "CVE-2025-31651",
+          "CVE-2025-46701",
+          "CVE-2025-48988",
+          "CVE-2025-48989",
+          "CVE-2025-49124",
+          "CVE-2025-49125",
+          "CVE-2025-52520",
+          "CVE-2025-53506",
+          "CVE-2025-55668",
+          "CVE-2025-55752",
+          "CVE-2025-55754",
+          "CVE-2025-61795",
+          "CVE-2025-66614",
+          "CVE-2026-24733",
+          "CVE-2026-24734",
+          "CVE-2026-24880",
+          "CVE-2026-25854",
+          "CVE-2026-29145",
+          "CVE-2026-29146",
+          "CVE-2026-34483",
+          "CVE-2026-34487",
+          "CVE-2026-34500",
+          "CVE-2026-41284",
+          "CVE-2026-41293",
+          "CVE-2026-42498",
+          "CVE-2026-43512",
+          "CVE-2026-43513",
+          "CVE-2026-43514",
+          "CVE-2026-43515",
+          "CVE-2026-50229",
+          "CVE-2026-53404",
+          "CVE-2026-53434",
+          "CVE-2026-55276",
+          "CVE-2026-55955",
+          "CVE-2026-55956",
+          "CVE-2026-55957",
+          "CVE-2026-59083",
+          "CVE-2026-59084",
+          "CVE-2026-65182",
+          "CVE-2026-65183",
+          "CVE-2026-65905",
+          "CVE-2026-65927",
+          "CVE-2026-66299",
+          "CVE-2026-66422",
+          "CVE-2026-68525",
+          "CVE-2026-68569",
+          "CVE-2026-68763",
+          "CVE-2026-73180"
+        ]
+      }
+    },
+    {
+      "name": "txw2-4.0.5.jar",
+      "gav": "org.glassfish.jaxb:txw2:4.0.5",
+      "SHA256": "917355bc451481f30d043b24d123110517966af34383901773882810dca480e5",
+      "target": false,
+      "implementationVersion": "4.0.5 - cb19596",
+      "on": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/txw2@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / build-version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "PURL Only",
+        "purls": [
+          "pkg:maven/org.glassfish.jaxb/txw2@4.0.5"
+        ],
+        "purlMatch": true,
+        "cpes": [],
+        "products": [
+          "file / name",
+          "jar / package name",
+          "pom / artifactid"
+        ],
+        "versions": [
+          "Manifest / build-version",
+          "file / version",
+          "pom / version"
+        ],
+        "reportedIDs": []
+      }
+    },
+    {
+      "name": "unbescape-1.1.6.RELEASE.jar",
+      "gav": "org.unbescape:unbescape:1.1.6.RELEASE",
+      "SHA256": "597cf87d5b1a4f385b9d1cec974b7b483abb3ee85fc5b3f8b62af8e4bec95c2c",
+      "target": false,
+      "implementationVersion": "1.1.6.RELEASE",
+      "on": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      },
+      "off": {
+        "parent": null,
+        "group": "Neither",
+        "purls": [],
+        "purlMatch": null,
+        "cpes": [],
+        "products": [
+          "Manifest / Bundle-Name",
+          "Manifest / Implementation-Title",
+          "Manifest / automatic-module-name",
+          "file / name",
+          "jar / package name"
+        ],
+        "versions": [
+          "Manifest / Implementation-Version"
+        ],
+        "reportedIDs": []
+      }
+    }
+  ]
+}

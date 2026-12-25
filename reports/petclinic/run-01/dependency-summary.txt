@@ -1,0 +1,9 @@
+========================================
+Spring PetClinic Dependency Summary
+========================================
+Collection Time          : 2026-12-18 16:49:25
+Direct Dependencies      : 14
+Transitive Dependencies  : 74
+All Runtime Dependencies : 88
+Unmatched Direct Files   : 0
+========================================

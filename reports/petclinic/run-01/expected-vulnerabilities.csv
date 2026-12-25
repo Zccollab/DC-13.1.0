@@ -1,0 +1,5 @@
+"SampleID","Component","Version","DependencyType","CVE","Expected","Source","Actual","Status"
+"NEG-001","postgresql","42.7.3","Direct","CVE-2024-1597","Not Detected","https://jdbc.postgresql.org/changelogs/2024-02-21-42.7.2-release/","","Not Run"
+"NEG-002","log4j-api","2.23.1","Transitive","CVE-2021-44228","Not Detected","https://logging.apache.org/security.html","","Not Run"
+"POS-001","postgresql","42.7.3","Direct","CVE-2026-42198","Detected","https://github.com/pgjdbc/pgjdbc/security/advisories/GHSA-98qh-xjc8-98pq","","Not Run"
+"POS-002","tomcat-embed-core","10.1.24","Transitive","CVE-2024-34750","Detected","https://tomcat.apache.org/security-10.html","","Not Run"
