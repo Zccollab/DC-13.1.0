@@ -1,0 +1,3 @@
+﻿Group,Parent,Component,Scope,Evidence,Path,SHA256
+H,org.springframework.boot:spring-boot:3.2.4,org.springframework:spring-core:6.1.5,compile,H-verbose-runtime.json,org/springframework/spring-core/6.1.5/spring-core-6.1.5.jar,476DAC28509B3F47D0B5E895A639FA75AC2218F074CE214E44832A836C469F7E
+H,org.springframework:spring-core:6.1.5,org.springframework:spring-jcl:6.1.5,compile,H-all-scopes.json,org/springframework/spring-jcl/6.1.5/spring-jcl-6.1.5.jar,C53540419E482242C815DB6D6A8CD80AF85A6A895E38329B9D9BD6B4616503EB

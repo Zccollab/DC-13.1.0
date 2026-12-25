@@ -1,0 +1,11 @@
+﻿Experiment: Experiment-05
+Repository: https://github.com/alibaba/spring-cloud-alibaba
+Project: Spring Cloud Alibaba
+Tag: 2023.0.1.2
+Commit: 6c26a49ec3f8991745a27783418529fe5b9db1f4
+License: Apache-2.0
+BuildTool: Maven
+JavaTarget: 17
+Scope: Full Project
+FirstLevelModules: 5
+DiscoveredProjectRecords: 71

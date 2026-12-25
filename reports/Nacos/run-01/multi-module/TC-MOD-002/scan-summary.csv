@@ -1,0 +1,11 @@
+﻿Scan,Module,MainJAR,RelatedJAR,VerifiedEmbeddedPOM,ReportDate
+A,nacos-config-example,59,0,13,2026-12-24T07:23:12.792974500Z
+B,nacos-discovery-example\nacos-discovery-provider-example,59,0,13,2026-12-24T07:38:40.361895Z
+C,nacos-gateway-example\nacos-gateway-provider-example,59,0,13,2026-12-24T07:38:49.022915800Z
+D,nacos-gateway-example\nacos-gateway-discovery-example,94,0,14,2026-12-24T07:38:58.982070300Z
+E,nacos-discovery-example\nacos-discovery-consumer-example,80,0,13,2026-12-24T07:39:09.893878200Z
+F,nacos-discovery-example\nacos-discovery-consumer-sclb-example,105,0,14,2026-12-24T07:39:22.140868Z
+G,nacos-discovery-example\nacos-reactivediscovery-consumer-example,86,0,14,2026-12-24T07:39:34.045533400Z
+H,nacos-discovery-example\nacos-discovery-spring-cloud-config-server-example,77,0,13,2026-12-24T07:39:46.150917500Z
+I,nacos-discovery-example\nacos-discovery-spring-cloud-config-client-example,67,0,13,2026-12-24T07:39:56.880930800Z
+ALL,ALL,145,541,14,2026-12-24T07:40:14.112365800Z

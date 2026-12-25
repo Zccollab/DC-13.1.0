@@ -1,0 +1,10 @@
+﻿Group,Module,JARs,WithFindings,ALLWithFindings,SingleRecords,ALLExpanded,SingleIDs,ALLIDs,OnlySingle,OnlyALL,Multiplicity,Content,Match
+A,nacos-config-example,59,7,7,155,155,98,98,0,0,0,0,155
+B,nacos-discovery-example\nacos-discovery-provider-example,59,7,7,155,155,98,98,0,0,0,0,155
+C,nacos-gateway-example\nacos-gateway-provider-example,59,7,7,155,155,98,98,0,0,0,0,155
+D,nacos-gateway-example\nacos-gateway-discovery-example,94,28,28,1373,1373,127,127,0,0,0,0,1373
+E,nacos-discovery-example\nacos-discovery-consumer-example,80,10,10,158,158,101,101,0,0,0,0,158
+F,nacos-discovery-example\nacos-discovery-consumer-sclb-example,105,17,17,613,613,166,166,0,0,0,0,613
+G,nacos-discovery-example\nacos-reactivediscovery-consumer-example,86,26,26,1369,1369,125,125,0,0,0,0,1369
+H,nacos-discovery-example\nacos-discovery-spring-cloud-config-server-example,77,18,18,184,184,113,113,0,0,0,0,184
+I,nacos-discovery-example\nacos-discovery-spring-cloud-config-client-example,67,12,12,170,170,111,111,0,0,0,0,170

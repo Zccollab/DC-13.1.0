@@ -1,0 +1,10 @@
+﻿Group,Module,Mode,Status
+A,nacos-config-example,offline,FAILED A-json.log
+B,nacos-discovery-example/nacos-discovery-provider-example,offline,FAILED B-json.log
+C,nacos-gateway-example/nacos-gateway-provider-example,offline,FAILED C-json.log
+D,nacos-gateway-example/nacos-gateway-discovery-example,offline,FAILED D-json.log
+E,nacos-discovery-example/nacos-discovery-consumer-example,offline,FAILED E-json.log
+F,nacos-discovery-example/nacos-discovery-consumer-sclb-example,offline,FAILED F-json.log
+G,nacos-discovery-example/nacos-reactivediscovery-consumer-example,offline,FAILED G-json.log
+H,nacos-discovery-example/nacos-discovery-spring-cloud-config-server-example,offline,FAILED H-json.log
+I,nacos-discovery-example/nacos-discovery-spring-cloud-config-client-example,offline,FAILED I-json.log

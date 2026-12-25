@@ -1,0 +1,6 @@
+TC-FUNC-002   Nacos run-01   PASS
+Occurrences: 71   Unique GAV: 24
+JAR metadata: 71/71
+Single PURL: 71/71   Main: 71   Related: 0
+ALL PURL: 71/71   Main: 24   Related: 47
+Rows with differences: 0

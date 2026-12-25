@@ -1,0 +1,7 @@
+"ArtifactId","Version","Maven","DC","SHA256","Result"
+"spring-cloud-starter-alibaba-nacos-config","2023.0.1.2","True","True","True","通过"
+"spring-cloud-alibaba-commons","2023.0.1.2","True","True","True","通过"
+"spring-context-support","1.0.11","True","True","True","通过"
+"nacos-client","2.3.2","True","True","True","通过"
+"nacos-auth-plugin","2.3.2","True","True","True","通过"
+"nacos-encryption-plugin","2.3.2","True","True","True","通过"

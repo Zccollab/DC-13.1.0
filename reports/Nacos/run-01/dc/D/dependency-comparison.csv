@@ -1,0 +1,7 @@
+﻿ArtifactId,Version,Maven,DC,SHA256,Result,Group,GroupId,Hash,HashInReport,Path
+spring-cloud-alibaba-commons,2023.0.1.2,True,True,True,通过,D,com.alibaba.cloud,5999A2A88BC137B3B3F2F317D33FC95ABB89CC869ADCE774AE939494D14FE6BD,True,com\alibaba\cloud\spring-cloud-alibaba-commons\2023.0.1.2\spring-cloud-alibaba-commons-2023.0.1.2.jar
+spring-cloud-starter-alibaba-nacos-discovery,2023.0.1.2,True,True,True,通过,D,com.alibaba.cloud,EB005D4B93F13AF940C9005310DA8E15BEA2C9E0520B9598AFCBDA52A3BAD668,True,com\alibaba\cloud\spring-cloud-starter-alibaba-nacos-discovery\2023.0.1.2\spring-cloud-starter-alibaba-nacos-discovery-2023.0.1.2.jar
+nacos-auth-plugin,2.3.2,True,True,True,通过,D,com.alibaba.nacos,7D7D1EFA0EFDEEC9E2C2A013E3296772841E009ED17E704415B4781211FC5D68,True,com\alibaba\nacos\nacos-auth-plugin\2.3.2\nacos-auth-plugin-2.3.2.jar
+nacos-client,2.3.2,True,True,True,通过,D,com.alibaba.nacos,D1B52B651942AC2C6F07751027F29D65E893A182C9B552FFF5C45337FFF3C1CE,True,com\alibaba\nacos\nacos-client\2.3.2\nacos-client-2.3.2.jar
+nacos-encryption-plugin,2.3.2,True,True,True,通过,D,com.alibaba.nacos,111C7D93CED2892B72204E9CF2877F0EF851B9EB0B9886CFE7197A07EC8F0B01,True,com\alibaba\nacos\nacos-encryption-plugin\2.3.2\nacos-encryption-plugin-2.3.2.jar
+spring-context-support,1.0.11,True,True,True,通过,D,com.alibaba.spring,227719B2063C0B93064EC34358D4A4E3B59D63C619BA9EB679095D287133EA92,True,com\alibaba\spring\spring-context-support\1.0.11\spring-context-support-1.0.11.jar

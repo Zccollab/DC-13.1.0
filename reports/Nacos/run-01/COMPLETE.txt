@@ -1,0 +1,7 @@
+Modules: 9/9
+Runtime JAR occurrences: 686
+Unique SHA-256: 145
+Alibaba components: 24
+Alibaba selected paths: 71
+Expected vs actual differences: 23 (see compare.csv)
+See reconciliation/ for Maven-verified runtime edges. Original raw trees and unmatched.csv are historical evidence.

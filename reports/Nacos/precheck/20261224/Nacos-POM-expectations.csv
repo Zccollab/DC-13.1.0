@@ -1,0 +1,18 @@
+﻿GroupId,ArtifactId,ExpectedVersion,Relation,ModuleCount,Groups,Status
+com.alibaba.cloud,spring-cloud-alibaba-commons,2023.0.1.2,传递候选,9,A B C D E F G H I,仅 POM 声明，待 Maven 确认
+com.alibaba.cloud,spring-cloud-alibaba-sentinel-datasource,2023.0.1.2,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.cloud,spring-cloud-circuitbreaker-sentinel,2023.0.1.2,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.cloud,spring-cloud-starter-alibaba-nacos-config,2023.0.1.2,直接,1,A,仅 POM 声明，待 Maven 确认
+com.alibaba.cloud,spring-cloud-starter-alibaba-nacos-discovery,2023.0.1.2,直接,8,B C D E F G H I,仅 POM 声明，待 Maven 确认
+com.alibaba.cloud,spring-cloud-starter-alibaba-sentinel,2023.0.1.2,直接,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-annotation-aspectj,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-cluster-client-default,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-cluster-server-default,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-core,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-parameter-flow-control,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-reactor-adapter,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-spring-webflux-adapter,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-spring-webmvc-v6x-adapter,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.csp,sentinel-transport-simple-http,1.8.8,传递候选,1,F,仅 POM 声明，待 Maven 确认
+com.alibaba.nacos,nacos-client,2.3.2,传递候选,9,A B C D E F G H I,仅 POM 声明，待 Maven 确认
+com.alibaba.spring,spring-context-support,1.0.11,传递候选,9,A B C D E F G H I,仅 POM 声明，待 Maven 确认

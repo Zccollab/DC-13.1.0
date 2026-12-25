@@ -1,0 +1,10 @@
+﻿Group,Module,SharedByAll,SharedBySome,Exclusive,Maven,DC_Single,DC_ALL
+A,nacos-config-example,47,11,1,59,59,59
+B,nacos-discovery-example\nacos-discovery-provider-example,47,12,0,59,59,59
+C,nacos-gateway-example\nacos-gateway-provider-example,47,12,0,59,59,59
+D,nacos-gateway-example\nacos-gateway-discovery-example,47,45,2,94,94,94
+E,nacos-discovery-example\nacos-discovery-consumer-example,47,33,0,80,80,80
+F,nacos-discovery-example\nacos-discovery-consumer-sclb-example,47,40,18,105,105,105
+G,nacos-discovery-example\nacos-reactivediscovery-consumer-example,47,39,0,86,86,86
+H,nacos-discovery-example\nacos-discovery-spring-cloud-config-server-example,47,18,12,77,77,77
+I,nacos-discovery-example\nacos-discovery-spring-cloud-config-client-example,47,19,1,67,67,67
