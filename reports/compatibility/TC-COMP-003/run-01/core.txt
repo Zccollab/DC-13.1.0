@@ -1,0 +1,32 @@
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Dependency-Check 13.1.0:
+[INFO] 
+[INFO] Dependency-Check ................................... SUCCESS [ 29.312 s]
+[INFO] Dependency-Check Utils ............................. SUCCESS [ 11.623 s]
+[INFO] Dependency-Check Core .............................. SUCCESS [ 37.468 s]
+[INFO] Dependency-Check Command Line ...................... SUCCESS [ 10.258 s]
+[INFO] Dependency-Check Ant Task .......................... SUCCESS [ 10.771 s]
+[INFO] Dependency-Check Maven Plugin ...................... SUCCESS [ 15.155 s]
+[INFO] Dependency-Check Plugin Archetype .................. SUCCESS [  0.330 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:56 min
+[INFO] Finished at: 2026-12-16T15:58:29+08:00
+[INFO] ------------------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for Dependency-Check 13.1.0:
+[INFO] 
+[INFO] Dependency-Check ................................... SUCCESS [ 29.312 s]
+[INFO] Dependency-Check Utils ............................. SUCCESS [ 11.623 s]
+[INFO] Dependency-Check Core .............................. SUCCESS [ 37.468 s]
+[INFO] Dependency-Check Command Line ...................... SUCCESS [ 10.258 s]
+[INFO] Dependency-Check Ant Task .......................... SUCCESS [ 10.771 s]
+[INFO] Dependency-Check Maven Plugin ...................... SUCCESS [ 15.155 s]
+[INFO] Dependency-Check Plugin Archetype .................. SUCCESS [  0.330 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:56 min
+[INFO] Finished at: 2026-12-16T15:58:29+08:00
+[INFO] ------------------------------------------------------------------------

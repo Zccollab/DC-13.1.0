@@ -1,0 +1,8 @@
+﻿Test ID: TC-COMP-005
+Phase: OSS Index API Connectivity Verification
+Timestamp: 2026-12-17 16:28:00 +08:00
+API Endpoint: https://api.guide.sonatype.com/api/v3/component-report
+HTTP Method: POST
+PURL: pkg:maven/org.apache.zeppelin/zeppelin-jdbc@0.11.0
+HTTP Status Code: 200
+Vulnerability Count: 1

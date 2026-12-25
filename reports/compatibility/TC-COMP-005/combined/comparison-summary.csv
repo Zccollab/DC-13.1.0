@@ -1,0 +1,4 @@
+﻿"Group","Dependencies","TotalVulnerabilities","NVD","OSSINDEX","TargetCVE","TargetOSSReferences"
+"Group A - NVD Only","1","11","11","0","1","0"
+"Group B - OSS Only","1","1","0","1","1","1"
+"Group C - Combined","1","11","11","0","1","1"
