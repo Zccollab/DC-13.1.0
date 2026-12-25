@@ -1,0 +1,15 @@
+TC-MOD-004   Nacos Example   run-01   Dependency-Check 13.1.0
+Group   Raw   Added  Edges  JARs  Depth  CVE links  Pending  Status
+  A     59      0     59    59     5       155       0     PASS
+  B     59      0     59    59     5       155       0     PASS
+  C     59      0     59    59     5       155       0     PASS
+  D     94      0     94    94     7      1373       0     PASS
+  E     80      0     80    80     5       158       0     PASS
+  F    105      0    105   105     5       613       0     PASS
+  G     86      0     86    86     6      1369       0     PASS
+  H     75      2     77    77     5       184       0     PASS
+  I     67      0     67    67     5       170       0     PASS
+Trees: 9/9   Nodes (incl. roots): 695   Edges: 686   Unmapped: 0
+ALL: 145 main + 541 verified related   No findings: 554
+CVE IDs: 197   Links per mode: 4332   Differences: 0   PASS
+Reference only: 683 duplicates, 1 conflict. Reverse paths verified in both modes.

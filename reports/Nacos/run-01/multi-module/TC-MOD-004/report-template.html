@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nacos Example · 依赖子树与漏洞路径</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0 auto;max-width:1320px;padding:30px 4%;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;color:#183449;background:#f7f9fc}
+h1 {font-size:28px;margin:2px 0 12px;letter-spacing:-.5px}
+small {color:#09695f;font-weight:bold;letter-spacing:1px}
+nav {position:sticky;top:0;z-index:1;background:#f7f9fc;padding:12px 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input,button,select {padding:8px 12px;font:inherit;border:1px solid #b9c9d4;border-radius:6px;background:white;color:inherit}
+input {flex:1;min-width:180px}
+button,summary,select {cursor:pointer}
+button {background:#124c50;color:white}
+output {font-size:14px;color:#24665e}
+details {border-left:2px solid #c7dada;margin:5px 0 5px clamp(6px,1.4vw,20px);padding-left:8px;overflow-wrap:anywhere}
+details.level0 {margin:10px 0;background:white;border:1px solid #d9e2ea;border-radius:8px;padding:6px}
+summary {padding:8px;color:#506477;font-size:14px}
+summary:hover,details[open]>summary {background:#edf6f5}
+summary strong {color:#132f43;font-size:15px}
+summary span {margin:0 18px;color:#346564;font-weight:bold}
+span.hit {color:#ad431a}
+p {font-size:13px;color:#516578;margin:5px 12px}
+.path {color:#075f5d}
+.ancestor > p,.ancestor > .findings,.ancestor > .refs {display:none}
+.refs {font-size:13px;padding:6px 12px;background:#fff6e5;color:#664613;line-height:1.9}
+a {color:#056d70}
+details {scroll-margin-top:90px}
+details:target>summary,.selected>summary {outline:2px solid #008378}
+.finding button {padding:2px;background:transparent;border:0}
+.finding:has(p:not([hidden])) {flex-basis:100%}
+.finding p {padding:6px 0}
+.finding button:focus-visible {outline:2px solid #00635d}
+.overview {margin-top:14px;background:#124c50;color:#fff;padding:12px 16px;border-radius:6px}
+.findings {display:flex;flex-wrap:wrap;gap:6px;padding:8px 12px}
+code {font-size:13px;padding:3px 6px;color:#7a350f;background:#fff1e3;border-radius:4px}
+code.match {outline:2px solid #cb6418}
+</style>
+<small>Nacos Example　/　run-01　/　TC-MOD-004</small>
+<h1>依赖子树与漏洞路径</h1>
+<div>下级仅统计选中路径。重复引用可跳转至选中节点，冲突版本单独标注。点击漏洞编号查看评分、CWE 和描述。</div>
+<div class="overview"><!--overview--></div>
+<nav>
+<label>模块 <select id="group"><option value="">全部</option><!--groups--></select></label>
+<input id="query" aria-label="查找组件或 CVE" placeholder="输入组件名、版本或 CVE 编号">
+<button id="reset">重置</button>
+<output id="count" aria-live="polite"></output>
+</nav>
+<main><!--trees--></main>
+<script>
+const group = document.querySelector("#group")
+const query = document.querySelector("#query")
+const trees = Array.from(document.querySelectorAll(".level0"))
+const count = document.querySelector("#count")
+function update() {
+  const term = query.value.trim().toLowerCase()
+  document.querySelectorAll(".selected").forEach(node => node.classList.remove("selected"))
+  let hits = 0
+  for (const tree of trees) {
+    const inScope = !group.value || tree.querySelector("strong").textContent.startsWith(group.value + " ·")
+    const nodes = [tree, ...tree.querySelectorAll("details")]
+    for (const node of nodes.reverse()) {
+      const title = node.querySelector("summary").textContent.split("本节点")[0].split("模块根")[0]
+      let match = title.toLowerCase().includes(term)
+      for (const row of node.querySelectorAll(":scope > .findings code")) {
+        const found = term && row.textContent.toLowerCase().includes(term)
+        row.classList.toggle("match", Boolean(found))
+        const button = row.parentElement
+        const expanded = Boolean(found && term.startsWith("cve-") && term === row.textContent.split(" · ")[1].toLowerCase())
+        button.nextElementSibling.hidden = !expanded
+        button.setAttribute("aria-expanded", String(expanded))
+        match ||= Boolean(found)
+      }
+      if (match && inScope) hits++
+      const ancestor = node.querySelector(":scope > details:not([hidden])")
+      node.classList.toggle("ancestor", Boolean(term && !match && ancestor))
+      node.hidden = !inScope || (!match && !ancestor)
+      node.open = Boolean(term && !node.hidden) || (node === tree && Boolean(group.value))
+      if (match && term && inScope) {
+        for (const child of node.querySelectorAll("details")) child.hidden = false
+      }
+    }
+  }
+  count.textContent = term ? "匹配 " + hits + " 个节点" : "共 " + hits + " 个节点（含根）"
+}
+document.querySelector("main").addEventListener("click", event => {
+  const button = event.target.closest(".finding button")
+  if (button) {
+    const info = button.nextElementSibling
+    info.hidden = !info.hidden
+    button.setAttribute("aria-expanded", String(!info.hidden))
+  }
+  const link = event.target.closest(".jump")
+  if (!link) return
+  event.preventDefault()
+  const target = document.getElementById(link.hash.slice(1))
+  query.value = ""
+  group.value = target.id[0]
+  update()
+  for (let node = target; node.tagName === "DETAILS"; node = node.parentElement) node.open = true
+  target.classList.add("selected")
+  target.querySelector("summary").focus({preventScroll:true})
+  target.scrollIntoView({block:"start"})
+})
+query.addEventListener("input", update)
+group.addEventListener("change", update)
+document.querySelector("#reset").onclick = () => {
+  query.value = ""
+  group.value = ""
+  update()
+}
+update()
+</script>
+</html>
