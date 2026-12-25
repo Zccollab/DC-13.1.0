@@ -1,6 +1,10 @@
-# Java / Maven
+# Java / Maven / Gradle
 target/
+build/
+.gradle/
 *.class
+*.jar
+*.war
 
 # IDE
 .idea/
@@ -19,10 +23,39 @@ dependency-check-data/
 secrets/
 application-local.yml
 application-local.properties
+*.pem
+*.key
+*.p12
 
-# Generated reports
-reports/
+# Logs
 *.log
 
 # Internal documents
 *.pdf
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# Temporary files
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Recheck outputs
+reports/**/recheck/
+
+# Nacos Maven dependency inputs
+/reports/Nacos/run-*/input/
+
+# Historical reports
+/reports/archive/
+
+# Temporary verification results
+/reports/**/recheck/
