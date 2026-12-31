@@ -29,6 +29,11 @@ application-local.properties
 
 # Logs
 *.log
+!/reports/Compressed/baseline/scan.log
+!/reports/Compressed/zip-testing/scan.log
+!/reports/Compressed/rar-testing/scan.log
+!/reports/Compressed/7z-testing/scan.log
+!/reports/Compressed/tar-testing/scan.log
 
 # Internal documents
 *.pdf

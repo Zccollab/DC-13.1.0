@@ -1,0 +1,612 @@
+2026-12-30 14:27:04,367 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: data.directory='D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,368 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: odc.autoupdate='false'
+2026-12-30 14:27:04,368 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: odc.reports.pretty.print='true'
+2026-12-30 14:27:04,370 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.jar.enabled='true'
+2026-12-30 14:27:04,370 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: updater.versioncheck.enabled='true'
+2026-12-30 14:27:04,370 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.msbuildproject.enabled='true'
+2026-12-30 14:27:04,372 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.archive.enabled='true'
+2026-12-30 14:27:04,372 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.knownexploited.enabled='true'
+2026-12-30 14:27:04,372 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.python.distribution.enabled='true'
+2026-12-30 14:27:04,372 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.python.package.enabled='true'
+2026-12-30 14:27:04,372 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.autoconf.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.maveninstall.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.pe.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.pip.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.pipfile.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.poetry.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.cmake.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.nuspec.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.nugetconf.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.assembly.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.bundle.audit.enabled='true'
+2026-12-30 14:27:04,373 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.filename.enabled='true'
+2026-12-30 14:27:04,375 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.mix.audit.enabled='true'
+2026-12-30 14:27:04,375 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.cargo.audit.enabled='true'
+2026-12-30 14:27:04,375 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.openssl.enabled='true'
+2026-12-30 14:27:04,375 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.composer.lock.enabled='true'
+2026-12-30 14:27:04,375 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.cpanfile.enabled='true'
+2026-12-30 14:27:04,376 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.golang.dep.enabled='true'
+2026-12-30 14:27:04,376 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.golang.mod.enabled='true'
+2026-12-30 14:27:04,376 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.dart.enabled='true'
+2026-12-30 14:27:04,376 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.node.package.enabled='true'
+2026-12-30 14:27:04,376 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.node.audit.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.yarn.audit.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.pnpm.audit.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.node.audit.use.cache='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.retirejs.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.swift.package.manager.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.swift.package.resolved.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.cocoapods.enabled='true'
+2026-12-30 14:27:04,377 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.carthage.enabled='true'
+2026-12-30 14:27:04,378 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.ruby.gemspec.enabled='true'
+2026-12-30 14:27:04,378 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.central.enabled='true'
+2026-12-30 14:27:04,378 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.central.use.cache='true'
+2026-12-30 14:27:04,378 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.ossindex.enabled='true'
+2026-12-30 14:27:04,378 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.ossindex.use.cache='true'
+2026-12-30 14:27:04,379 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: junit.fail.on.cvss='0.0'
+2026-12-30 14:27:04,380 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: analyzer.nexus.proxy='true'
+2026-12-30 14:27:04,380 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: hosted.suppressions.enabled='true'
+2026-12-30 14:27:04,513 org.owasp.dependencycheck.App:384
+DEBUG - Scanning D:/实习/sca-experiments/experiment-06-compressed.7z
+2026-12-30 14:27:04,520 org.owasp.dependencycheck.App:403
+DEBUG - BaseDir: D:\实习\sca-experiments
+2026-12-30 14:27:04,520 org.owasp.dependencycheck.App:404
+DEBUG - Include: experiment-06-compressed.7z
+2026-12-30 14:27:04,525 org.owasp.dependencycheck.App:422
+DEBUG - Found file D:\实习\sca-experiments\experiment-06-compressed.7z
+2026-12-30 14:27:04,535 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Archive Analyzer
+2026-12-30 14:27:04,536 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer File Name Analyzer
+2026-12-30 14:27:04,540 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Jar Analyzer
+2026-12-30 14:27:04,541 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Hint Analyzer
+2026-12-30 14:27:04,543 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer CPE Analyzer
+2026-12-30 14:27:04,545 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer False Positive Analyzer
+2026-12-30 14:27:04,546 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Dependency Bundling Analyzer
+2026-12-30 14:27:04,547 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Dependency Merging Analyzer
+2026-12-30 14:27:04,548 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer NVD CVE Analyzer
+2026-12-30 14:27:04,550 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Vulnerability Suppression Analyzer
+2026-12-30 14:27:04,557 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Central Analyzer
+2026-12-30 14:27:04,558 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Nexus Analyzer
+2026-12-30 14:27:04,558 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Artifactory Analyzer
+2026-12-30 14:27:04,559 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Nuspec Analyzer
+2026-12-30 14:27:04,560 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Nugetconf Analyzer
+2026-12-30 14:27:04,561 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer MSBuild Project Analyzer
+2026-12-30 14:27:04,562 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Assembly Analyzer
+2026-12-30 14:27:04,569 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer OpenSSL Source Analyzer
+2026-12-30 14:27:04,571 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Node Package Analyzer
+2026-12-30 14:27:04,572 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Node Audit Analyzer
+2026-12-30 14:27:04,573 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Yarn Audit Analyzer
+2026-12-30 14:27:04,574 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Pnpm Audit Analyzer
+2026-12-30 14:27:04,577 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer RetireJS Analyzer
+2026-12-30 14:27:04,579 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Ruby Bundle Audit Analyzer
+2026-12-30 14:27:04,584 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Version Filter Analyzer
+2026-12-30 14:27:04,585 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Sonatype OSS Index Analyzer
+2026-12-30 14:27:04,624 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Known Exploited Vulnerability Analyzer
+2026-12-30 14:27:04,626 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Unused Suppression Rule Analyzer
+2026-12-30 14:27:04,626 org.owasp.dependencycheck.analyzer.AnalyzerService:113
+DEBUG - Loaded Analyzer Libman Analyzer
+2026-12-30 14:27:04,628 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,753 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,754 org.owasp.dependencycheck.utils.Settings:1539
+DEBUG - Data directory: D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01
+2026-12-30 14:27:04,754 org.owasp.dependencycheck.utils.Settings:1555
+DEBUG - Connection String: 'jdbc:h2:file:D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01\odc;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;'
+2026-12-30 14:27:04,754 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,755 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,755 org.owasp.dependencycheck.utils.Settings:1539
+DEBUG - Data directory: D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01
+2026-12-30 14:27:04,755 org.owasp.dependencycheck.utils.Settings:1555
+DEBUG - Connection String: 'jdbc:h2:file:D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01\odc;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;'
+2026-12-30 14:27:04,756 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,782 org.owasp.dependencycheck.utils.WriteLock:168
+DEBUG - Lock file created (main) 1c5a2f3401f9d2cc7978de1ff3179d99 @ 2026-12-30 14:27:04.782
+2026-12-30 14:27:04,782 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,782 org.owasp.dependencycheck.utils.Settings:1539
+DEBUG - Data directory: D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01
+2026-12-30 14:27:04,783 org.owasp.dependencycheck.utils.Settings:1555
+DEBUG - Connection String: 'jdbc:h2:file:D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01\odc;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;'
+2026-12-30 14:27:04,783 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:04,784 org.owasp.dependencycheck.utils.FileUtils:124
+DEBUG - Temporary directory is `C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8`
+2026-12-30 14:27:04,784 org.owasp.dependencycheck.Engine:978
+DEBUG - copying database D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01\odc.mv.db to C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8
+2026-12-30 14:27:04,869 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: data.h2.directory='C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8'
+2026-12-30 14:27:04,870 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: data.connection_string='jdbc:h2:file:%s;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;ACCESS_MODE_DATA=r'
+2026-12-30 14:27:04,870 org.owasp.dependencycheck.utils.Settings:1063
+DEBUG - Setting: odc.autoupdate='false'
+2026-12-30 14:27:04,876 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:143
+DEBUG - Loading driver 'org.h2.Driver'
+2026-12-30 14:27:04,878 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8'
+2026-12-30 14:27:04,878 org.owasp.dependencycheck.utils.Settings:1539
+DEBUG - Data directory: C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8
+2026-12-30 14:27:04,879 org.owasp.dependencycheck.utils.Settings:1555
+DEBUG - Connection String: 'jdbc:h2:file:C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8\odc;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;ACCESS_MODE_DATA=r'
+2026-12-30 14:27:04,879 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:178
+DEBUG - Loading database connection
+2026-12-30 14:27:04,879 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:179
+DEBUG - Connection String: jdbc:h2:file:C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8\odc;AUTOCOMMIT=ON;CACHE_SIZE=65536;RETENTION_TIME=1000;MAX_COMPACT_TIME=10000;ACCESS_MODE_DATA=r
+2026-12-30 14:27:04,879 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:180
+DEBUG - Database User: dcuser
+2026-12-30 14:27:05,063 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:245
+DEBUG - Database product: h2
+2026-12-30 14:27:05,075 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:504
+DEBUG - DC Schema: 5.6
+2026-12-30 14:27:05,079 org.owasp.dependencycheck.data.nvdcve.DatabaseManager:505
+DEBUG - DB Schema: 5.6
+2026-12-30 14:27:05,083 org.owasp.dependencycheck.utils.WriteLock:240
+DEBUG - Lock released (main) 1c5a2f3401f9d2cc7978de1ff3179d99 @ 2026-12-30 14:27:05.083
+2026-12-30 14:27:05,152 org.owasp.dependencycheck.Engine:612
+INFO  - 
+
+Dependency-Check is an open source tool performing a best effort analysis of 3rd party dependencies; false positives and false negatives may exist in the analysis performed by the tool. Use of the tool and the reporting provided constitutes acceptance for use in an AS IS condition, and there are NO warranties, implied or otherwise, with regard to the analysis or its use. Any use of the tool and the reporting provided is at the user's risk. In no event shall the copyright holder or OWASP be held liable for any damages whatsoever arising out of or in connection with the use of this tool, the analysis performed, or the resulting report.
+
+
+   About ODC: https://dependency-check.github.io/DependencyCheck/general/internals.html
+   False Positives: https://dependency-check.github.io/DependencyCheck/general/suppression.html
+
+
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:621
+DEBUG - 
+----------------------------------------------------
+BEGIN ANALYSIS
+----------------------------------------------------
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:622
+INFO  - Analysis Started
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Archive Analyzer
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Archive Analyzer (not enabled)
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Ruby Bundle Audit Analyzer
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Ruby Bundle Audit Analyzer (not enabled)
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing File Name Analyzer
+2026-12-30 14:27:05,153 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting File Name Analyzer
+2026-12-30 14:27:05,155 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: File Name Analyzer.
+2026-12-30 14:27:05,155 org.owasp.dependencycheck.Engine:645
+INFO  - Finished File Name Analyzer (0 seconds)
+2026-12-30 14:27:05,155 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Jar Analyzer
+2026-12-30 14:27:05,155 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Jar Analyzer (not enabled)
+2026-12-30 14:27:05,155 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Central Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Central Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Nexus Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.analyzer.AbstractAnalyzer:104
+DEBUG - Nexus Analyzer has been disabled
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Nexus Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Artifactory Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.analyzer.AbstractAnalyzer:104
+DEBUG - Artifactory Analyzer has been disabled
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Artifactory Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Nuspec Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Nuspec Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Nugetconf Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Nugetconf Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing MSBuild Project Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping MSBuild Project Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Assembly Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Assembly Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing OpenSSL Source Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping OpenSSL Source Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Node Package Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Node Package Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Libman Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Libman Analyzer (not enabled)
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Dependency Merging Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Dependency Merging Analyzer
+2026-12-30 14:27:05,156 org.owasp.dependencycheck.Engine:781
+DEBUG - Parallel processing is not supported: Dependency Merging Analyzer.
+2026-12-30 14:27:05,158 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Dependency Merging Analyzer (0 seconds)
+2026-12-30 14:27:05,158 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Hint Analyzer
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.analyzer.HintAnalyzer:328
+DEBUG - 50 hint rules were loaded.
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.analyzer.HintAnalyzer:329
+DEBUG - 6 duplicating hint rules were loaded.
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Hint Analyzer
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: Hint Analyzer.
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Hint Analyzer (0 seconds)
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Version Filter Analyzer
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Version Filter Analyzer (not enabled)
+2026-12-30 14:27:05,216 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing CPE Analyzer
+2026-12-30 14:27:06,868 org.owasp.dependencycheck.analyzer.CPEAnalyzer:213
+INFO  - Created CPE Index (1 seconds)
+2026-12-30 14:27:06,869 org.owasp.dependencycheck.analyzer.CPEAnalyzer:188
+DEBUG - Skipping CPE Analysis for npm
+2026-12-30 14:27:06,949 org.owasp.dependencycheck.analyzer.AbstractSuppressionAnalyzer:192
+DEBUG - 627 base suppression rules were loaded.
+2026-12-30 14:27:06,951 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:06,951 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:06,952 org.owasp.dependencycheck.utils.Settings:1264
+DEBUG - Settings.getDataFile() - file: 'D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01'
+2026-12-30 14:27:06,977 org.owasp.dependencycheck.utils.WriteLock:168
+DEBUG - Lock file created (main) 8c0d0b332def1637e4e41c085a5fe3c3 @ 2026-12-30 14:27:06.977
+2026-12-30 14:27:06,978 org.owasp.dependencycheck.analyzer.AbstractSuppressionAnalyzer:285
+DEBUG - copying hosted suppressions file D:\实习\dependency-check-data-13.1.0\TC-COMP-004-run-01\publishedSuppressions.xml to C:\Users\zhenm\AppData\Local\Temp\dc-basesuppressions6750130431416046785.xml
+2026-12-30 14:27:06,980 org.owasp.dependencycheck.utils.WriteLock:240
+DEBUG - Lock released (main) 8c0d0b332def1637e4e41c085a5fe3c3 @ 2026-12-30 14:27:06.98
+2026-12-30 14:27:07,003 org.owasp.dependencycheck.analyzer.AbstractSuppressionAnalyzer:294
+DEBUG - 327 hosted suppression rules were loaded.
+2026-12-30 14:27:07,004 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting CPE Analyzer
+2026-12-30 14:27:07,004 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: CPE Analyzer.
+2026-12-30 14:27:07,005 org.owasp.dependencycheck.Engine:645
+INFO  - Finished CPE Analyzer (1 seconds)
+2026-12-30 14:27:07,005 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing False Positive Analyzer
+2026-12-30 14:27:07,005 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting False Positive Analyzer
+2026-12-30 14:27:07,005 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: False Positive Analyzer.
+2026-12-30 14:27:07,005 org.owasp.dependencycheck.Engine:645
+INFO  - Finished False Positive Analyzer (0 seconds)
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing NVD CVE Analyzer
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting NVD CVE Analyzer
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: NVD CVE Analyzer.
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:645
+INFO  - Finished NVD CVE Analyzer (0 seconds)
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Node Audit Analyzer
+2026-12-30 14:27:07,006 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Node Audit Analyzer (not enabled)
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Yarn Audit Analyzer
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Yarn Audit Analyzer (not enabled)
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Pnpm Audit Analyzer
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Pnpm Audit Analyzer (not enabled)
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing RetireJS Analyzer
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping RetireJS Analyzer (not enabled)
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Sonatype OSS Index Analyzer
+2026-12-30 14:27:07,007 org.owasp.dependencycheck.analyzer.OssIndexAnalyzer:149
+WARN  - Sonatype OSS Index Analyzer disabled due to missing credentials. Authentication with token is now required, and OSS Index is migrating to Sonatype Guide. See https://dependency-check.github.io/DependencyCheck/analyzers/oss-index-analyzer.html for more information on authentication with Sonatype Guide OSS Index.
+2026-12-30 14:27:07,008 org.owasp.dependencycheck.Engine:647
+DEBUG - Skipping Sonatype OSS Index Analyzer (not enabled)
+2026-12-30 14:27:07,008 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Vulnerability Suppression Analyzer
+2026-12-30 14:27:07,008 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Vulnerability Suppression Analyzer
+2026-12-30 14:27:07,008 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: Vulnerability Suppression Analyzer.
+2026-12-30 14:27:07,008 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Vulnerability Suppression Analyzer (0 seconds)
+2026-12-30 14:27:07,009 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Known Exploited Vulnerability Analyzer
+2026-12-30 14:27:07,010 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Known Exploited Vulnerability Analyzer
+2026-12-30 14:27:07,010 org.owasp.dependencycheck.Engine:778
+DEBUG - Parallel processing with up to 16 threads: Known Exploited Vulnerability Analyzer.
+2026-12-30 14:27:07,010 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Known Exploited Vulnerability Analyzer (0 seconds)
+2026-12-30 14:27:07,011 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Dependency Bundling Analyzer
+2026-12-30 14:27:07,011 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Dependency Bundling Analyzer
+2026-12-30 14:27:07,011 org.owasp.dependencycheck.Engine:781
+DEBUG - Parallel processing is not supported: Dependency Bundling Analyzer.
+2026-12-30 14:27:07,011 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Dependency Bundling Analyzer (0 seconds)
+2026-12-30 14:27:07,011 org.owasp.dependencycheck.Engine:795
+DEBUG - Initializing Unused Suppression Rule Analyzer
+2026-12-30 14:27:07,012 org.owasp.dependencycheck.Engine:730
+DEBUG - Starting Unused Suppression Rule Analyzer
+2026-12-30 14:27:07,012 org.owasp.dependencycheck.Engine:781
+DEBUG - Parallel processing is not supported: Unused Suppression Rule Analyzer.
+2026-12-30 14:27:07,012 org.owasp.dependencycheck.Engine:645
+INFO  - Finished Unused Suppression Rule Analyzer (0 seconds)
+2026-12-30 14:27:07,013 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Archive Analyzer'
+2026-12-30 14:27:07,013 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Ruby Bundle Audit Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'File Name Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Jar Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Central Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Nexus Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Artifactory Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Nuspec Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Nugetconf Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'MSBuild Project Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Assembly Analyzer'
+2026-12-30 14:27:07,014 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'OpenSSL Source Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Node Package Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Libman Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Dependency Merging Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Hint Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Version Filter Analyzer'
+2026-12-30 14:27:07,015 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'CPE Analyzer'
+2026-12-30 14:27:07,018 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'False Positive Analyzer'
+2026-12-30 14:27:07,018 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'NVD CVE Analyzer'
+2026-12-30 14:27:07,018 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Node Audit Analyzer'
+2026-12-30 14:27:07,018 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Yarn Audit Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Pnpm Audit Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'RetireJS Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Sonatype OSS Index Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Vulnerability Suppression Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Known Exploited Vulnerability Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Dependency Bundling Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:826
+DEBUG - Closing Analyzer 'Unused Suppression Rule Analyzer'
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:655
+DEBUG - 
+----------------------------------------------------
+END ANALYSIS
+----------------------------------------------------
+2026-12-30 14:27:07,019 org.owasp.dependencycheck.Engine:657
+INFO  - Analysis Complete (1 seconds)
+2026-12-30 14:27:07,034 org.apache.velocity.runtime.RuntimeInstance:272
+DEBUG - Initializing Velocity, Calling init()...
+2026-12-30 14:27:07,035 org.apache.velocity.runtime.RuntimeInstance:276
+DEBUG - Starting Apache Velocity 2.5
+2026-12-30 14:27:07,040 org.apache.velocity.runtime.RuntimeInstance:582
+DEBUG - Default Properties resource: org/apache/velocity/runtime/defaults/velocity.properties
+2026-12-30 14:27:07,043 org.apache.velocity.runtime.RuntimeInstance:417
+WARN  - deprecation warnings are on; set runtime.deprecation.warn to false to silence them
+2026-12-30 14:27:07,044 org.apache.velocity.runtime.RuntimeInstance:426
+WARN  - runtime.strict_math is false: lenient math is deprecated, set it to true to fix this warning - math operations on null or non-numeric operands and divisions by zero will not silently be skipped.
+2026-12-30 14:27:07,050 org.apache.velocity.runtime.resource.loader.ResourceLoaderFactory:48
+DEBUG - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.FileResourceLoader
+2026-12-30 14:27:07,051 org.apache.velocity.runtime.resource.loader.FileResourceLoader:85
+DEBUG - FileResourceLoader: adding path '.'
+2026-12-30 14:27:07,052 org.apache.velocity.runtime.resource.ResourceCacheImpl:119
+DEBUG - initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+2026-12-30 14:27:07,055 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+2026-12-30 14:27:07,056 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+2026-12-30 14:27:07,057 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+2026-12-30 14:27:07,058 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+2026-12-30 14:27:07,059 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+2026-12-30 14:27:07,061 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+2026-12-30 14:27:07,062 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+2026-12-30 14:27:07,063 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+2026-12-30 14:27:07,083 org.apache.velocity.runtime.ParserPoolImpl:58
+DEBUG - Created 20 parsers.
+2026-12-30 14:27:07,094 org.apache.velocity.runtime.VelocimacroFactory:152
+DEBUG - "velocimacro.library.path" is not set. Trying default library: velocimacros.vtl
+2026-12-30 14:27:07,098 org.apache.velocity.runtime.VelocimacroFactory:162
+DEBUG - Default library velocimacros.vtl not found. Trying old default library: VM_global_library.vm
+2026-12-30 14:27:07,098 org.apache.velocity.runtime.VelocimacroFactory:174
+DEBUG - Old default library VM_global_library.vm not found.
+2026-12-30 14:27:07,098 org.apache.velocity.runtime.VelocimacroFactory:258
+DEBUG - allowInline = true: VMs can be defined inline in templates
+2026-12-30 14:27:07,098 org.apache.velocity.runtime.VelocimacroFactory:279
+DEBUG - allowInlineToOverride = false: VMs defined inline may NOT replace previous VM definitions
+2026-12-30 14:27:07,099 org.apache.velocity.runtime.VelocimacroFactory:302
+DEBUG - allowInlineLocal = false: VMs defined inline will be global in scope if allowed.
+2026-12-30 14:27:07,099 org.apache.velocity.runtime.VelocimacroFactory:320
+DEBUG - autoload off: VM system will not automatically reload global library macros
+2026-12-30 14:27:07,104 org.owasp.dependencycheck.reporting.ReportGenerator:323
+INFO  - Writing HTML report to: D:\实习\PRD-platform\reports\Compressed\7z-testing\dependency-check-report.html
+2026-12-30 14:27:07,163 org.apache.velocity.runtime.VelocimacroFactory:390
+DEBUG - added VM writeHtmlException: source=org.apache.velocity.Template@311ccf7d
+2026-12-30 14:27:07,207 org.apache.velocity.runtime.RuntimeInstance:272
+DEBUG - Initializing Velocity, Calling init()...
+2026-12-30 14:27:07,207 org.apache.velocity.runtime.RuntimeInstance:276
+DEBUG - Starting Apache Velocity 2.5
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.RuntimeInstance:582
+DEBUG - Default Properties resource: org/apache/velocity/runtime/defaults/velocity.properties
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.RuntimeInstance:417
+WARN  - deprecation warnings are on; set runtime.deprecation.warn to false to silence them
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.RuntimeInstance:426
+WARN  - runtime.strict_math is false: lenient math is deprecated, set it to true to fix this warning - math operations on null or non-numeric operands and divisions by zero will not silently be skipped.
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.resource.loader.ResourceLoaderFactory:48
+DEBUG - ResourceLoader instantiated: org.apache.velocity.runtime.resource.loader.FileResourceLoader
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.resource.loader.FileResourceLoader:85
+DEBUG - FileResourceLoader: adding path '.'
+2026-12-30 14:27:07,208 org.apache.velocity.runtime.resource.ResourceCacheImpl:119
+DEBUG - initialized (class org.apache.velocity.runtime.resource.ResourceCacheImpl) with class java.util.Collections$SynchronizedMap cache map.
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Stop
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Define
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Break
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Evaluate
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Macro
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Parse
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Include
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.RuntimeInstance:1144
+DEBUG - Loaded System Directive: org.apache.velocity.runtime.directive.Foreach
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.ParserPoolImpl:58
+DEBUG - Created 20 parsers.
+2026-12-30 14:27:07,209 org.apache.velocity.runtime.VelocimacroFactory:152
+DEBUG - "velocimacro.library.path" is not set. Trying default library: velocimacros.vtl
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:162
+DEBUG - Default library velocimacros.vtl not found. Trying old default library: VM_global_library.vm
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:174
+DEBUG - Old default library VM_global_library.vm not found.
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:258
+DEBUG - allowInline = true: VMs can be defined inline in templates
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:279
+DEBUG - allowInlineToOverride = false: VMs defined inline may NOT replace previous VM definitions
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:302
+DEBUG - allowInlineLocal = false: VMs defined inline will be global in scope if allowed.
+2026-12-30 14:27:07,210 org.apache.velocity.runtime.VelocimacroFactory:320
+DEBUG - autoload off: VM system will not automatically reload global library macros
+2026-12-30 14:27:07,210 org.owasp.dependencycheck.reporting.ReportGenerator:323
+INFO  - Writing JSON report to: D:\实习\PRD-platform\reports\Compressed\7z-testing\dependency-check-report.json
+2026-12-30 14:27:07,227 org.apache.velocity.runtime.VelocimacroFactory:390
+DEBUG - added VM writeJsonException: source=org.apache.velocity.Template@3bbcfe0d
+2026-12-30 14:27:07,239 org.owasp.dependencycheck.reporting.ReportGenerator:534
+DEBUG - pretify json: D:\实习\PRD-platform\reports\Compressed\7z-testing\dependency-check-report.json
+2026-12-30 14:27:08,255 org.owasp.dependencycheck.data.nvdcve.CveDB:239
+DEBUG - Closing database
+2026-12-30 14:27:08,256 org.owasp.dependencycheck.data.nvdcve.CveDB:241
+DEBUG - Cache cleared
+2026-12-30 14:27:08,259 org.owasp.dependencycheck.data.nvdcve.CveDB:244
+DEBUG - Connection closed
+2026-12-30 14:27:08,259 org.owasp.dependencycheck.data.nvdcve.CveDB:250
+DEBUG - Resources released
+2026-12-30 14:27:08,259 org.owasp.dependencycheck.data.nvdcve.DriverLoader:57
+DEBUG - Begin deregister driver
+2026-12-30 14:27:08,260 org.owasp.dependencycheck.data.nvdcve.DriverLoader:59
+DEBUG - End deregister driver
+2026-12-30 14:27:08,272 org.owasp.dependencycheck.utils.Settings:975
+DEBUG - Deleting ALL temporary files from `C:\Users\zhenm\AppData\Local\Temp\dctemp277abf0e-7993-46b8-bbb1-9fe85a417de8`
+2026-12-30 14:27:08,291 org.owasp.dependencycheck.App:91
+DEBUG - Exit code: 0
